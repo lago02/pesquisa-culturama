@@ -11,7 +11,7 @@
         <legend>Dados Pessoais</legend>
 
         <label for="nome-user">Nome:</label>
-        <input type="text" name="nome" id="nome-user" required><br>
+        <input type="text" name="nome" id="nome-user" placeholder="Digite seu nome completo" required><br>
 
         <label for="idade-user">Idade:</label>
         <input type="number" name="idade" id="idade-user" min="12" max="100" required><br>
@@ -23,7 +23,7 @@
         <input type="email" name="e-mail" id="email-user" required><br>
 
         <label for="tel-user">Telefone:</label>
-        <input type="number" name="telefone" id="tel-user" pattern="[0-9]{11}"><br>
+        <input type="number" name="telefone" id="tel-user" pattern="[0-9]{11}" placeholder="(11) 98548-7451"><br>
 
         <label for="arquivo-user">Anexe um Arquivo</label>
         <input type="file" name="upload" id="arquivo-user">
@@ -31,8 +31,61 @@
 
     <fieldset>
         <legend>Perfil</legend>
-        <label for="genero">Gênero</label>
-        <input type="radio" name="Masculino" id="masc">
+        <p>Gênero</p>
+
+        <input type="radio" name="genero" id="generoUser" value="Feminino">
+        <label for="generoUser">Feminino</label>
+
+        <input type="radio" name="genero" id="generoMasc" value="Masculino">
+        <label for="generoMasc">Masculino</label>
+
+        <input type="radio" name="genero" id="naoInformar" value="Prefiro não informar">
+        <label for="naoInformar">Prefiro não informar</label><br>
+
+        <label for="maritalStatusUser">Estado Civil:</label>
+        <select name="maritalStatus" id="maritalStatusUser" >
+            <option value="notInformed">Selecione...</option>
+            <option value="Casado">Casado</option>
+            <option value="Solteiro">Solteiro</option>
+            <option value="Divorciado">Divorciado</option>
+            <option value="União estável">União estável</option>
+        </select>
+
+        <label for="estado">Selecione um estado:</label>
+
+        <select name="estado" id="estado">
+            <option value="notInformed">-- Escolha um estado --</option>
+            <option value="AC">Acre</option>
+            <option value="AL">Alagoas</option>
+            <option value="AP">Amapá</option>
+            <option value="AM">Amazonas</option>
+            <option value="BA">Bahia</option>
+            <option value="CE">Ceará</option>
+            <option value="DF">Distrito Federal</option>
+            <option value="ES">Espírito Santo</option>
+            <option value="GO">Goiás</option>
+            <option value="MA">Maranhão</option>
+            <option value="MT">Mato Grosso</option>
+            <option value="MS">Mato Grosso do Sul</option>
+            <option value="MG">Minas Gerais</option>
+            <option value="PA">Pará</option>
+            <option value="PB">Paraíba</option>
+            <option value="PR">Paraná</option>
+            <option value="PE">Pernambuco</option>
+            <option value="PI">Piauí</option>
+            <option value="RJ">Rio de Janeiro</option>
+            <option value="RN">Rio Grande do Norte</option>
+            <option value="RS">Rio Grande do Sul</option>
+            <option value="RO">Rondônia</option>
+            <option value="RR">Roraima</option>
+            <option value="SC">Santa Catarina</option>
+            <option value="SP">São Paulo</option>
+            <option value="SE">Sergipe</option>
+            <option value="TO">Tocantins</option>
+        </select> <br>
+
+        <label for="cityUser">Cidade:</label>
+        <input type="text" name="city" id="cityUser" placeholder="Ex.: São paulo">
     </fieldset>
 
 </body>
