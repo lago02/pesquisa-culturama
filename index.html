@@ -31,8 +31,64 @@
 
     <fieldset>
         <legend>Perfil</legend>
-        <label for="genero">Gênero</label>
-        <input type="radio" name="Masculino" id="masc">
+        <p>Gênero</p>
+
+        <input type="radio" name="genero" id="generoUser" value="Feminino">
+        <label for="generoUser">Feminino</label>
+
+        <input type="radio" name="genero" id="generoMasc" value="Masculino">
+        <label for="generoMasc">Masculino</label>
+
+        <input type="radio" name="genero" id="naoInformar" value="Prefiro não informar">
+        <label for="naoInformar">Prefiro não informar</label><br>
+
+        <label for="maritalStatusUser">Estado Civil:</label>
+        <select name="maritalStatus" id="maritalStatusUser" >
+            <option value="notInformed">Selecione...</option>
+            <option value="Casado">Casado</option>
+            <option value="Solteiro">Solteiro</option>
+            <option value="Divorciado">Divorciado</option>
+            <option value="União estável">União estável</option>
+        </select>
+
+        <label for="estado">Selecione um estado:</label>
+
+        <select name="estado" id="estado">
+            <option value="notInformed">-- Escolha um estado --</option>
+            <option value="AC">Acre</option>
+            <option value="AL">Alagoas</option>
+            <option value="AP">Amapá</option>
+            <option value="AM">Amazonas</option>
+            <option value="BA">Bahia</option>
+            <option value="CE">Ceará</option>
+            <option value="DF">Distrito Federal</option>
+            <option value="ES">Espírito Santo</option>
+            <option value="GO">Goiás</option>
+            <option value="MA">Maranhão</option>
+            <option value="MT">Mato Grosso</option>
+            <option value="MS">Mato Grosso do Sul</option>
+            <option value="MG">Minas Gerais</option>
+            <option value="PA">Pará</option>
+            <option value="PB">Paraíba</option>
+            <option value="PR">Paraná</option>
+            <option value="PE">Pernambuco</option>
+            <option value="PI">Piauí</option>
+            <option value="RJ">Rio de Janeiro</option>
+            <option value="RN">Rio Grande do Norte</option>
+            <option value="RS">Rio Grande do Sul</option>
+            <option value="RO">Rondônia</option>
+            <option value="RR">Roraima</option>
+            <option value="SC">Santa Catarina</option>
+            <option value="SP">São Paulo</option>
+            <option value="SE">Sergipe</option>
+            <option value="TO">Tocantins</option>
+        </select>
+
+
+
+
+
+
     </fieldset>
 
 </body>
